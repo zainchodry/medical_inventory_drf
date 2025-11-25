@@ -1,0 +1,53 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+*.env
+
+# Django
+*.sqlite3
+db.sqlite3
+/media/
+staticfiles/
+*.log
+
+# Pytest
+.cache/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.DS_Store
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
+
+# Coverage
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+
+# Node / frontend (if used)
+node_modules/
+npm-debug.log
+yarn-error.log
